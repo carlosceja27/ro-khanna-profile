@@ -415,6 +415,27 @@ blockquote footer {
   margin: 0 0 0.5rem;
 }
 
+.video-embed {
+  position: relative;
+  overflow: hidden;
+  padding-block-end: 56.25%;
+  margin: 0.75rem 0;
+  background: #000;
+}
+
+.video-embed iframe {
+  position: absolute;
+  inset: 0;
+  inline-size: 100%;
+  block-size: 100%;
+  border: 0;
+}
+
+.video .video-credit {
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+
 .video p:last-child {
   margin-bottom: 0;
 }
